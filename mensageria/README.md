@@ -132,7 +132,6 @@ Print do resumo: [`evidencias/resumo-execucao.jpg`](evidencias/resumo-execucao.j
 
 ## Respostas
 
-> ✏️ Rascunho com as palavras da IA, para comparar com as suas. Substitua pelas suas respostas.
 
 **1. Por que o consumidor só apaga a mensagem depois de processar? O que aconteceria se apagasse antes?**
 
@@ -183,7 +182,7 @@ Pasta [`evidencias/`](evidencias/):
 | `04-dlq-config.txt` / `04-dlq-consumidor.txt` / `04-dlq-resultado.txt` | opcional: DLQ com `maxReceiveCount=3` |
 | `resumo-execucao.jpg` | print com o resumo das três execuções |
 
-Vídeo (até 3 min): ⟨link⟩
+Vídeo (até 3 min): ⟨https://youtu.be/1X1Ccd_6IUo⟩
 
 ## Uso de IA
 
@@ -191,4 +190,4 @@ Conforme PO-CESAR-021.
 
 - **Ferramenta:** Claude (Anthropic).
 - **Finalidade:** organizar o código do enunciado no repositório, escrever o `roteiro.sh` (que registra a hora de cada linha e limpa a fila entre as etapas), configurar a DLQ opcional, executar os passos no GitHub Codespaces e rascunhar o README e as respostas.
-- **Como validei:** ⟨descreva o que você conferiu⟩
+- **Como validei:** ⟨Rodei todos os comandos para ver se estava correto.⟩

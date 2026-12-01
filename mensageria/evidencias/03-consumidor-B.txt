@@ -1,0 +1,9 @@
+17:15:17 3807 guia G-R-002 H-Recife
+17:15:17 3807 guia G-R-004 H-Recife
+17:15:17 3807 guia G-R-006 H-Recife
+17:15:17 3807 guia G-R-008 H-Recife
+17:15:17 3807 guia G-R-010 H-Recife
+17:15:17 3807 guia G-R-012 H-Recife
+17:15:17 3807 guia G-R-015 H-Recife
+17:15:17 3807 guia G-R-019 H-Recife
+17:15:32 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '2'}

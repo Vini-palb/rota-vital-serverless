@@ -1,0 +1,14 @@
+17:15:17 3805 guia G-R-001 H-Recife
+17:15:17 3805 guia G-R-003 H-Recife
+17:15:17 3805 guia G-R-005 H-Recife
+17:15:17 3805 guia G-R-007 H-Recife
+17:15:17 3805 guia G-R-009 H-Recife
+17:15:17 3805 guia G-R-011 H-Recife
+17:15:17 3805 guia G-R-013 H-Recife
+17:15:17 3805 guia G-R-014 H-Recife
+17:15:17 3805 guia G-R-016 H-Recife
+17:15:17 3805 guia G-R-017 H-Recife
+17:15:17 3805 guia G-R-018 H-Recife
+17:15:17 3805 guia G-R-020 H-Recife
+17:15:17 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '1'}
+17:15:47 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '3'}

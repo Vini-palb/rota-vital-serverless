@@ -1,0 +1,23 @@
+$ docker ps
+CONTAINER ID   IMAGE                           COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+541b718be71c   softwaremill/elasticmq-native   "/sbin/tini -- /opt/…"   5 seconds ago   Up 3 seconds   0.0.0.0:9324->9324/tcp, [::]:9324->9324/tcp   elasticmq
+
+$ aws sqs create-queue --queue-name guias --attributes VisibilityTimeout=15
+{
+    "QueueUrl": "http://localhost:9324/000000000000/guias"
+}
+
+$ aws sqs get-queue-attributes --attribute-names All
+{
+    "Attributes": {
+        "ApproximateNumberOfMessagesDelayed": "0",
+        "VisibilityTimeout": "15",
+        "ApproximateNumberOfMessagesNotVisible": "0",
+        "LastModifiedTimestamp": "1796145236",
+        "QueueArn": "arn:aws:sqs:elasticmq:000000000000:guias",
+        "CreatedTimestamp": "1796145236",
+        "ApproximateNumberOfMessages": "0",
+        "ReceiveMessageWaitTimeSeconds": "0",
+        "DelaySeconds": "0"
+    }
+}

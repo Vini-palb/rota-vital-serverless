@@ -1,5 +1,7 @@
 # Rota Vital · Função serverless de guia de transporte
 
+> **Atividade 2 (Mensageria):** está na pasta [`mensageria/`](mensageria/), com README próprio.
+
 Atividade individual 1 (Serverless), Infraestrutura de Software, ADS, CESAR School, 2026.2.
 
 Uma função (AWS Lambda, Python 3.12) recebe uma requisição do Rota Vital e devolve a guia de transporte. Ela pode ser acionada por **evento** (`sam local invoke`) e por **HTTP** (`sam local start-api` + `curl`).

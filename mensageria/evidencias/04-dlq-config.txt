@@ -1,0 +1,9 @@
+{
+    "QueueUrl": "http://localhost:9324/000000000000/guias-dlq"
+}
+ARN da DLQ: arn:aws:sqs:elasticmq:000000000000:guias-dlq
+{
+    "Attributes": {
+        "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:elasticmq:000000000000:guias-dlq\",\"maxReceiveCount\":3}"
+    }
+}
